@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Priya Manna — Creative Technologist and Computer Engineering student. Personal portfolio featuring AeroTrace A(Q)I, GitAtlas, and GauSetu."
+    />
+    <title>Priya Manna — Creative Technologist</title>
+
+    <!-- Editorial typography matching the reference portfolio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body id="top">
+    <!-- Keyboard skip link for screen readers and keyboard-only navigation -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Site Header & Primary Navigation (Flexbox) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">&#10047;</span>
+          <span class="brand-name">Priya Manna</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero / Introduction Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Creative Technologist &middot; B.E. Computer Engineering</p>
+            <h1 id="hero-heading" class="hero-title">Priya Manna</h1>
+            <p class="hero-tagline">Where creativity meets code.</p>
+            <p class="hero-intro">
+              Exploring the intersection of technology, design and human
+              experiences &mdash; turning ideas into things people can interact
+              with.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">Explore Projects</a>
+              <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+            </div>
+          </div>
+
+          <!-- Subtle monochrome botanical accent inspired by the main portfolio -->
+          <aside class="hero-accent" aria-hidden="true">
+            <div class="botanical-frame">
+              <svg
+                class="botanical-svg"
+                viewBox="0 0 240 280"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M120 258 C120 205, 118 160, 120 105"
+                  stroke="currentColor"
+                  stroke-width="1.25"
+                />
+                <path
+                  d="M120 198 C92 184, 72 162, 64 134 C88 138, 108 158, 120 184"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                />
+                <path
+                  d="M120 176 C148 162, 168 140, 176 112 C152 116, 132 136, 120 162"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                />
+                <path
+                  d="M120 106 C100 84, 98 48, 120 24 C142 48, 140 84, 120 106 Z"
+                  stroke="currentColor"
+                  stroke-width="1.25"
+                />
+                <path
+                  d="M120 106 C92 100, 68 78, 66 52 C90 56, 108 74, 120 106 Z"
+                  stroke="currentColor"
+                  stroke-width="1.15"
+                />
+                <path
+                  d="M120 106 C148 100, 172 78, 174 52 C150 56, 132 74, 120 106 Z"
+                  stroke="currentColor"
+                  stroke-width="1.15"
+                />
+                <circle cx="120" cy="64" r="3" fill="currentColor" />
+                <circle cx="96" cy="76" r="2" fill="currentColor" opacity="0.55" />
+                <circle cx="144" cy="76" r="2" fill="currentColor" opacity="0.55" />
+              </svg>
+              <p class="botanical-caption">Editorial Study &middot; 01</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="section about-section" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">01 / Profile</p>
+            <h2 id="about-heading" class="section-title">About Me</h2>
+          </div>
+
+          <div class="about-grid">
+            <figure class="about-media">
+              <img
+                src="images/priya-portrait.webp"
+                alt="Monochrome editorial portrait of Priya Manna"
+                width="640"
+                height="800"
+                loading="lazy"
+              />
+            </figure>
+
+            <div class="about-body">
+              <p class="about-role">
+                Computer Engineering Student &middot; Creative Technologist
+              </p>
+              <p class="about-lead">
+                Exploring the intersection of AI, software development and
+                creative design. I enjoy turning ideas into meaningful digital
+                experiences.
+              </p>
+
+              <div class="about-meta-grid">
+                <div class="meta-block">
+                  <h3 class="meta-label">Education</h3>
+                  <p class="meta-title">B.E. Computer Engineering</p>
+                  <p class="meta-sub">
+                    Thakur College of Engineering &amp; Technology (TCET)
+                  </p>
+                </div>
+
+                <div class="meta-block">
+                  <h3 class="meta-label">Recognition</h3>
+                  <ul class="recognition-list">
+                    <li>
+                      <strong>National Green Earth Challenge</strong>
+                      <span>&mdash; National-Level Semi-Finalist</span>
+                    </li>
+                    <li>
+                      <strong>IIT Kharagpur Composit Ideathon 2026</strong>
+                      <span>&mdash; 3rd Prize</span>
+                    </li>
+                    <li>
+                      <strong>ISSD Research Sprint 2026</strong>
+                      <span>&mdash; Winner</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section (CSS Grid) -->
+      <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">02 / Capabilities</p>
+            <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+          </div>
+
+          <ul class="skills-grid">
+            <li class="skill-card">
+              <span class="skill-index">01</span>
+              <h3 class="skill-name">HTML5 &amp; CSS3</h3>
+              <p class="skill-detail">
+                Semantic markup, Flexbox, CSS Grid, and responsive layouts.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">02</span>
+              <h3 class="skill-name">JavaScript &amp; React</h3>
+              <p class="skill-detail">
+                Interactive interfaces, component architecture, and state flow.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">03</span>
+              <h3 class="skill-name">Python &amp; Django</h3>
+              <p class="skill-detail">
+                Backend logic, REST APIs, and structured web applications.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">04</span>
+              <h3 class="skill-name">C++ &amp; Java</h3>
+              <p class="skill-detail">
+                Data structures, algorithms, and object-oriented programming.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">05</span>
+              <h3 class="skill-name">MySQL</h3>
+              <p class="skill-detail">
+                Relational schema design, querying, and data integrity.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">06</span>
+              <h3 class="skill-name">AI &amp; Multi-Agent Systems</h3>
+              <p class="skill-detail">
+                Agentic workflows, LLM orchestration, and developer tooling.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">07</span>
+              <h3 class="skill-name">Git, GitHub &amp; Docker</h3>
+              <p class="skill-detail">
+                Version control, collaborative workflows, and containerization.
+              </p>
+            </li>
+            <li class="skill-card">
+              <span class="skill-index">08</span>
+              <h3 class="skill-name">UI/UX &amp; Figma</h3>
+              <p class="skill-detail">
+                Editorial typography, wireframing, and human-centered prototypes.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Projects Section (CSS Grid) -->
+      <section
+        id="projects"
+        class="section projects-section"
+        aria-labelledby="projects-heading"
+      >
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">03 / Selected Work</p>
+            <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 01: AeroTrace A(Q)I -->
+            <article class="project-card">
+              <div class="project-media">
+                <img
+                  src="images/aerotrace.jpg"
+                  alt="AeroTrace A(Q)I air-quality intelligence platform interface showing geospatial pollution analysis"
+                  width="1400"
+                  height="699"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-number">01</span>
+                  <ul class="project-tags" aria-label="Project disciplines">
+                    <li>Product Design</li>
+                    <li>Frontend Development</li>
+                    <li>Geographic UX</li>
+                  </ul>
+                </div>
+
+                <h3 class="project-title">AeroTrace A(Q)I</h3>
+                <p class="project-tagline">Trace the air. Understand the source.</p>
+                <p class="project-summary">
+                  An urban air-quality intelligence platform that goes beyond
+                  displaying AQI numbers. AeroTrace A(Q)I combines live
+                  air-quality readings, geospatial analysis and pollution-source
+                  investigation to help uncover where pollution may be
+                  originating and turn environmental data into actionable
+                  insights.
+                </p>
+
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://aerotrace-a-q-i.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Application <span aria-hidden="true">&#8599;</span>
+                  </a>
+                  <a
+                    class="project-link"
+                    href="https://github.com/priyamanna13/AeroTrace-A-Q-I"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository <span aria-hidden="true">&#8599;</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 02: GitAtlas -->
+            <article class="project-card">
+              <div class="project-media project-media--portrait">
+                <img
+                  src="images/git-atlas.jpg"
+                  alt="GitAtlas multi-agent GitHub repository analysis workspace interface"
+                  width="720"
+                  height="1280"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-number">02</span>
+                  <ul class="project-tags" aria-label="Project disciplines">
+                    <li>Agentic AI</li>
+                    <li>Multi-Agent Systems</li>
+                    <li>Frontend Development</li>
+                  </ul>
+                </div>
+
+                <h3 class="project-title">GitAtlas</h3>
+                <p class="project-tagline">
+                  Your repository, understood by a team of AI agents.
+                </p>
+                <p class="project-summary">
+                  An agentic AI workspace that reads and analyses GitHub
+                  repositories to uncover their architecture, dependencies and
+                  important files. Its multi-agent workflow helps developers
+                  understand unfamiliar codebases, generate automated
+                  documentation and prepare pull/push requests.
+                </p>
+
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://github.com/priyamanna13/GitAtlas-Hackathon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository <span aria-hidden="true">&#8599;</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 03: GauSetu -->
+            <article class="project-card">
+              <div class="project-media project-media--portrait">
+                <img
+                  src="images/gau-setu.jpg"
+                  alt="GauSetu mobile-first UI/UX prototype for a breed-specific dairy ecosystem"
+                  width="699"
+                  height="1400"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-number">03</span>
+                  <ul class="project-tags" aria-label="Project disciplines">
+                    <li>Product Concept</li>
+                    <li>UI/UX Design</li>
+                    <li>Business Pitch</li>
+                  </ul>
+                </div>
+
+                <h3 class="project-title">GauSetu</h3>
+                <p class="project-tagline">From Happy Cows to Happy House.</p>
+                <p class="project-summary">
+                  A breed-specific dairy ecosystem concept exploring how
+                  thoughtful digital experiences can connect farmers with a more
+                  organised dairy ecosystem. Designed as a mobile-first UI/UX
+                  prototype, GauSetu translates an early-stage business idea
+                  into a visual product experience.
+                </p>
+
+                <div class="project-links">
+                  <span class="project-status">Mobile-First UI/UX Prototype</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section
+        id="contact"
+        class="section contact-section"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container contact-inner">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow--light">04 / Contact</p>
+            <h2 id="contact-heading" class="contact-title">
+              Let&rsquo;s make something thoughtful.
+            </h2>
+            <p class="contact-subtitle">
+              Open to full-stack web development opportunities, creative
+              technology collaborations, and thoughtful product builds.
+            </p>
+          </div>
+
+          <ul class="contact-links">
+            <li>
+              <a class="contact-item" href="mailto:priyamanna1307@gmail.com">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">priyamanna1307@gmail.com &#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="contact-item"
+                href="https://github.com/priyamanna13"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/priyamanna13 &#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="contact-item"
+                href="https://linkedin.com/in/priya-manna-387284375"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/priya-manna-387284375 &#8599;</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Flexbox) -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; 2026 Priya Manna &mdash; Portfolio built with code &amp; care.
+        </p>
+
+        <ul class="footer-links">
+          <li><a href="mailto:priyamanna1307@gmail.com">Email</a></li>
+          <li>
+            <a
+              href="https://github.com/priyamanna13"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://linkedin.com/in/priya-manna-387284375"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </li>
+          <li><a href="#top">Top &#8593;</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
